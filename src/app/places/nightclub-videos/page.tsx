@@ -8,10 +8,10 @@ import Link from "next/link";
 import VideoPlayer from "@/components/VideoPlayer";
 
 export default function NightclubVideosPage() {
-  const phone = "+201055599706";
+  const phone = "01055599706";
   const videos = [
     {
-      title: "أفضل نايت كلوب في القاهرة | VIP وأسعار 2026",
+      title: "أفضل نايت كلوب في القاهرة | VIP وأسعار 2027",
       description: "فيديو مميز يشرح تجربة الحجز في نايت كلوب القاهرة، العروض، الأسعار والمسارات.",
       url: "/videos/nightclub-promo.mp4",
       thumbnail: "/images/nightclub0.jpeg",
@@ -83,7 +83,7 @@ export default function NightclubVideosPage() {
       name: video.title,
       description: video.description,
       thumbnailUrl: `https://www.nightclubegypt.com${video.thumbnail}`,
-      uploadDate: "2026-04-03T00:00:00+00:00",
+      uploadDate: "2027-04-03T00:00:00+00:00",
       duration: video.duration,
       contentUrl: `https://www.nightclubegypt.com${video.url}`,
       embedUrl: `https://www.nightclubegypt.com${video.url}`,
@@ -102,13 +102,13 @@ export default function NightclubVideosPage() {
     <>
       <SEOUnified
         pageType="places"
-        customTitle="🎥 فيديوهات نايت كلوب القاهرة 2026 | سهرات VIP وتجارب حقيقية | حجز فوري +201055599706"
+        customTitle="🎥 فيديوهات نايت كلوب القاهرة 2027 | سهرات VIP وتجارب حقيقية | حجز فوري 01055599706"
         customDescription="🎥 شاهد فيديوهات سهرات نايت كلوب في القاهرة والجيزة والعجوزة. فيديوهات حقيقية من النوادي وحجز VIP بكل سهولة."
         customKeywords={[
           "فيديوهات نايت كلوب القاهرة", "فيديوهات سهرات VIP", "فيديو نايت كلوب الجيزة",
           "فيديوهات سهرات العجوزة", "فيديوهات نايت كلوب حقيقية", "حجز نايت كلوب فيديو",
           "فيديو ديسكو القاهرة", "فيديوهات حفلات نايت كلوب", "فيديوهات نادي ليلي",
-          "فيديوهات VIP مصر", "سهرات فيديو نايت كلوب", "فيديوهات سهرات VIP 2026",
+          "فيديوهات VIP مصر", "سهرات فيديو نايت كلوب", "فيديوهات سهرات VIP 2027",
           "أحسن فيديوهات نايت كلوب", "حجز VIP فيديو", "فيديو نايت كلوب مصر"
         ]}
         customImage="https://www.nightclubegypt.com/images/nightclub0.jpeg"
@@ -156,7 +156,7 @@ export default function NightclubVideosPage() {
         <h2>فيديوهات نايت كلوب مصر VIP حجز سريع</h2>
         <p>فيديوهات نايت كلوب في القاهرة والإسكندرية والغردقة وشرم الشيخ. احجز الآن في أفضل الملاهي الليلية والنوادي الفاخرة بأسعار مخفضة. شاهد فيديوهات السهرات VIP ومقاطع تجارب الزوار الحقيقية. نايت كلوب عصري مع DJs عالميين وموسيقى حية وراقصات وعروض ضوء.</p>
         <p>أفضل نايت كلوب في مصر: Stage Cairo Club, Cosmo Lounge, OVID Club, Fox Club, Tango Club, Cash Cairo, Omni Club, Shots Club, Echo Club, Volt Lounge, Kalije Night Club, Sansee Club, Disco NoX Club, Sahalal Club.</p>
-        <p>حجز نايت كلوب VIP بأسعار مناسبة مع خدمة سريعة وجودة عالية. باقات VIP شاملة مشروبات وطعام وجلسات خاصة. قابل للاتصال على رقم الحجز السريع +201055599706. سهرات يومية وحفلات أسبوعية خاصة. موسيقى عربية وعالمية مع DJs محترفين.</p>
+        <p>حجز نايت كلوب VIP بأسعار مناسبة مع خدمة سريعة وجودة عالية. باقات VIP شاملة مشروبات وطعام وجلسات خاصة. قابل للاتصال على رقم الحجز السريع 01055599706. سهرات يومية وحفلات أسبوعية خاصة. موسيقى عربية وعالمية مع DJs محترفين.</p>
         <p>نايت كلوب الجيزة والعجوزة وكورنيش النيل والمعادي والزمالك والمهندسين والدقي. حجز مباشر عبر الموقع أو الهاتف. أرخص أسعار حجز نايت كلوب مع خصومات حتى 50%. VIP غرف خاصة وطاولات مميزة وخدمة شخصية.</p>
         <p>فيديو حجز نايت كلوب، فيديو جولة داخل النادي، فيديو تجربة الأسعار، فيديو العروض الحية، فيديو الموسيقى والدي جي، فيديو الراقصات والعروض الفنية. محتوى فيديو عالي الجودة يوضح تفاصيل السهرة كاملة.</p>
         <p>Night Club Egypt - منصة حجز موثوقة لأفضل نوادي مصر. حجز آمن وسريع بدون تكاليف إضافية. تقييمات حقيقية من الزوار وآراء صادقة. توصيات مخصصة حسب ميزانيتك ورغباتك.</p>

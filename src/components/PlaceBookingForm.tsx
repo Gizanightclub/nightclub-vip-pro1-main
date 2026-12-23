@@ -19,19 +19,19 @@ const PlaceBookingForm = ({ place }: { place: Place }) => {
   const [guestCount, setGuestCount] = useState(2);
   const packages = place.packages;
   const [selectedPackage, setSelectedPackage] = useState<string>(packages[0]?.id || "standard");
-  const [useInstaPay, setUseInstaPay] = useState<PaymentOption | null>(null);
+  const [useInstaPay, setUseInstaPay] = useState<PaymentOption>("instaPay");
   const [paidOnSite, setPaidOnSite] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [discountCode, setDiscountCode] = useState("");
   const [appliedDiscount, setAppliedDiscount] = useState(0);
   const [isValidCode, setIsValidCode] = useState(false);
   const [invalidCodeMessage, setInvalidCodeMessage] = useState("");
+  const [couplesConfirmed, setCouplesConfirmed] = useState(false);
 
   const selectedPkg = packages.find((pkg) => pkg.id === selectedPackage);
   const basePrice = (selectedPkg?.price || 0) * guestCount;
   const discountAmount = Math.floor(basePrice * appliedDiscount);
   const total = basePrice - discountAmount;
-  const paymentSelectionError = useInstaPay === null && message?.includes("طريقة الدفع");
 
   // التحقق من كود الخصم
   const checkDiscountCode = () => {
@@ -71,58 +71,38 @@ const PlaceBookingForm = ({ place }: { place: Place }) => {
       return;
     }
 
-    if (!useInstaPay) {
-      setMessage("❌ يرجى اختيار طريقة الدفع أولاً قبل إكمال الحجز.");
+    if (place.couplesOnly && !couplesConfirmed) {
+      setMessage("❌ هذا المكان مخصص للكبلز فقط. يرجى تأكيد الحجز لزوجين (رجل وامرأة) قبل الإرسال.");
       return;
     }
 
     const selectedPkg = packages.find((pkg) => pkg.id === selectedPackage);
-    const status = useInstaPay === "instaPay" ? (paidOnSite ? "Paid" : "Pending InstaPay") : "Not Paid";
 
     const whatsappText = encodeURIComponent(`
+🎉 *كل عام وأنتم بخير بمناسبة العام الجديد 2027* 🎉
 🎉 *طلب حجز جديد - Night Club Egypt* 🎉
 
-📍 *تفاصيل المكان*
-🏢 المكان: ${place.name}
-📍 الموقع: ${place.location}
+📍 *المكان:* ${place.name}
+📍 *الموقع:* ${place.location}
+${place.couplesOnly ? "👫 *نوع الحجز:* كبلز فقط (رجل وامرأة)" : ""}
 
-👤 *بيانات العميل*
-👤 الاسم: ${name}
-📞 الهاتف: ${phone}
-📅 التاريخ: ${date}
+👤 *الاسم:* ${name}
+📞 *الهاتف:* ${phone}
+📅 *التاريخ:* ${date}
+🎫 *الباقة:* ${selectedPkg?.name}
+👥 *عدد الأشخاص:* ${guestCount}
 
-💼 *تفاصيل الحجز*
-🎫 الباقة: ${selectedPkg?.name}
-👥 عدد الأشخاص: ${guestCount}
-💰 السعر الأساسي: ${basePrice} EGP
-${discountCode ? `🏷️ كود الخصم: ${discountCode}` : ""}
-${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} EGP (${appliedDiscount * 100}%)` : ""}
+💰 *الإجمالي:* ${total} جنيه
+${useInstaPay === "instaPay" ? "💳 *الدفع:* InstaPay\n📸 يرجى إرسال سكرين شوت من التحويل" : "💳 *الدفع:* حجز بدون دفع"}
 
-✅ *الإجمالي: ${total} EGP*
-
-💳 طريقة الدفع: ${useInstaPay === "instaPay" ? "InstaPay" : "حجز بدون دفع"}
-📊 حالة الدفع: ${status}
-
-----------------------
-⚠️ يرجى الاتصال قبل أن يتحرك أو يتم تأكيد الحجز.
-📞 اتصل الآن على: 01055599706
-📞 أو: 01286110562
-
-يرجى التواصل أولاً للتأكيد قبل أي حجز غير مدفوع.
-----------------------
-شكراً لاختياركم Night Club Egypt 🎉
-استمتعوا بأجمل الأوقات والذكريات معنا ✨
+*يرجى الاتصال على 01055599706 وإرسال اللوكيشن للمكان قبل التحرك.*
 `);
 
     // فتح WhatsApp
     window.open(`https://wa.me/201055599706?text=${whatsappText}`, "_blank");
 
-    // إذا اختار InstaPay، افتح الرابط الآمن للدفع
     if (useInstaPay === "instaPay") {
-      setTimeout(() => {
-        window.open("https://ipn.eg/S/sabersry/instapay/2B3xKM", "_blank");
-      }, 1000);
-      setMessage("✅ تم إرسال طلب الحجز! سيتم فتح صفحة الدفع عبر InstaPay...");
+      setMessage("✅ تم إرسال طلب الحجز ودفع InstaPay.");
     } else {
       setMessage("✅ تم إرسال طلب الحجز بنجاح! سيتم التواصل معك قريباً عبر واتساب.");
     }
@@ -134,12 +114,11 @@ ${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} EGP (${appli
       setDate("");
       setGuestCount(2);
       setSelectedPackage(packages[0]?.id || "standard");
-      setUseInstaPay(null);
-      setPaidOnSite(false);
       setMessage(null);
       setDiscountCode("");
       setAppliedDiscount(0);
       setIsValidCode(false);
+      setCouplesConfirmed(false);
     }, 2000);
   };
 
@@ -358,21 +337,51 @@ ${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} EGP (${appli
                 </div>
               </div>
 
+              {place.couplesOnly && (
+                <div className="rounded-lg border border-yellow-400/40 bg-yellow-400/10 p-4">
+                  <p className="text-sm font-bold text-yellow-300 mb-3">
+                    تنبيه: هذا المكان للحجز للكبلز فقط (رجل وامرأة). لا يُقبل الحجز للأفراد أو مجموعات الرجال فقط.
+                  </p>
+                  <label className="flex items-center gap-3 cursor-pointer text-sm text-white">
+                    <input
+                      type="checkbox"
+                      checked={couplesConfirmed}
+                      onChange={(e) => setCouplesConfirmed(e.target.checked)}
+                      className="h-4 w-4 accent-yellow-400"
+                    />
+                    <span>نعم، الحجز سيكون لكبلز (رجل وامرأة)</span>
+                  </label>
+                </div>
+              )}
+
               {/* طريقة الدفع */}
-              <fieldset
-                className={`rounded-lg border p-4 bg-black/20 transition-all ${
-                  paymentSelectionError
-                    ? "border-red-500/80 bg-red-500/10 shadow-[0_0_0_1px_rgba(239,68,68,0.35)]"
-                    : "border-purple-500/20"
-                }`}
-                aria-invalid={paymentSelectionError}
-              >
+              <fieldset className="rounded-lg border border-purple-500/20 p-4 bg-black/20">
                 <legend className="text-sm font-semibold text-gray-200">طريقة الدفع</legend>
-                <div className="flex flex-wrap gap-3 mt-2">
+                <div className="grid grid-cols-2 gap-3 mt-2">
                   <button
                     type="button"
-                    onClick={() => setUseInstaPay("noPayment")}
-                    className={`rounded-lg px-4 py-2 font-bold text-sm transition ${
+                    onClick={() => {
+                      setUseInstaPay("instaPay");
+                      setPaidOnSite(true);
+                      setMessage("✅ تم فتح صفحة الدفع عبر InstaPay.");
+                      window.open("https://ipn.eg/S/sabersry/instapay/2B3xKM", "_blank", "noopener,noreferrer");
+                    }}
+                    className={`w-full rounded-lg px-3 py-3 font-bold text-sm transition ${
+                      useInstaPay === "instaPay"
+                        ? "bg-gradient-to-r from-fuchsia-500 to-pink-500 text-white shadow-lg shadow-pink-500/40"
+                        : "bg-white/10 text-gray-300 hover:bg-white/20"
+                    }`}
+                  >
+                    InstaPay
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setUseInstaPay("noPayment");
+                      setPaidOnSite(false);
+                      setMessage(null);
+                    }}
+                    className={`w-full rounded-lg px-3 py-3 font-bold text-sm transition ${
                       useInstaPay === "noPayment"
                         ? "bg-gradient-to-r from-yellow-400 to-orange-400 text-black shadow-lg shadow-yellow-400/40"
                         : "bg-white/10 text-gray-300 hover:bg-white/20"
@@ -380,63 +389,22 @@ ${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} EGP (${appli
                   >
                     حجز بدون دفع
                   </button>
-                  <a
-                    href="https://ipn.eg/S/sabersry/instapay/2B3xKM"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => {
-                      setUseInstaPay("instaPay");
-                      setMessage("✅ تم اختيار الدفع الآن مباشرة عبر InstaPay.");
-                    }}
-                    className={`rounded-lg px-4 py-2 font-bold text-sm transition ${
-                      useInstaPay === "instaPay"
-                        ? "bg-gradient-to-r from-green-500 to-emerald-500 text-white shadow-lg shadow-green-500/40"
-                        : "bg-white/10 text-gray-300 hover:bg-white/20"
-                    }`}
-                  >
-                    💳 الدفع الآن مباشر InstaPay
-                  </a>
                 </div>
-
-                {useInstaPay === "instaPay" && (
-                  <p className="mt-3 rounded-md border border-amber-400/30 bg-amber-500/10 px-3 py-2 text-xs font-medium text-amber-200">
-                    الرجاء إرسال Screen Shot للتحويل مع رقم الحجز على واتساب للتأكيد.
-                  </p>
-                )}
-
-                {paymentSelectionError && (
-                  <p className="mt-3 text-xs font-medium text-red-400">اختر طريقة الدفع لإكمال الحجز.</p>
-                )}
               </fieldset>
 
-              {useInstaPay === "instaPay" && (
-                <div className="flex items-center gap-3">
-                  <input
-                    type="checkbox"
-                    id="paidOnSite"
-                    checked={paidOnSite}
-                    onChange={(e) => setPaidOnSite(e.target.checked)}
-                    className="h-4 w-4 accent-cyan-500"
-                  />
-                  <label htmlFor="paidOnSite" className="text-sm text-gray-300">
-                    ✓ تم الدفع عبر InstaPay
-                  </label>
-                </div>
-              )}
-
               {/* الأزرار */}
-              <div className="flex flex-col gap-3 md:flex-row pt-4">
+              <div className="grid grid-cols-2 gap-3 pt-4">
                 <Button
                   type="submit"
-                  className="flex-1 bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold py-3 rounded-lg hover:scale-105 transition"
+                  className="w-full bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-bold py-3 rounded-lg hover:scale-105 transition px-2"
                 >
-                  <Check className="w-5 h-5 mr-2" />
+                  <Check className="w-5 h-5 mr-2 shrink-0" />
                   إرسال الحجز عبر واتساب
                 </Button>
                 <Button
                   type="button"
                   variant="outline"
-                  className="flex-1 bg-gradient-to-r from-purple-500 to-purple-700 text-white font-bold py-3 rounded-lg hover:scale-105 transition border-purple-500/50"
+                  className="w-full bg-gradient-to-r from-purple-500 to-purple-700 text-white font-bold py-3 rounded-lg hover:scale-105 transition border-purple-500/50"
                   onClick={() => router.back()}
                 >
                   العودة

@@ -92,9 +92,9 @@ export default function BookingGuide() {
               </CardDescription>
             </CardHeader>
             <CardContent className="text-center">
-              <div className="text-3xl font-bold text-white mb-4">+201055599706</div>
+              <div className="text-3xl font-bold text-white mb-4">01055599706</div>
               <p className="text-gray-300 mb-6">اتصل بنا مباشرة للحجز الفوري والاستفسار عن الأسعار</p>
-              <Link href="tel:+201055599706">
+              <Link href="tel:01055599706">
                 <Button
                   size="lg"
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-3"
@@ -172,7 +172,7 @@ export default function BookingGuide() {
                 احجز عبر الواتساب
               </Button>
             </Link>
-            <Link href="tel:+201055599706">
+            <Link href="tel:01055599706">
               <Button
                 size="lg"
                 variant="outline"
@@ -214,7 +214,7 @@ export default function BookingGuide() {
                 "name": "كيف أحجز طاولة VIP؟",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "اتصل على +201055599706 أو أرسل رسالة على الواتساب واطلب طاولة VIP. الأسعار تبدأ من 1500 جنيه."
+                  "text": "اتصل على 01055599706 أو أرسل رسالة على الواتساب واطلب طاولة VIP. الأسعار تبدأ من 1500 جنيه."
                 }
               },
               {

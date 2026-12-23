@@ -177,6 +177,12 @@ export const removeUnusedCSS = () => {
 // Service Worker registration للتخزين المؤقت
 export const registerServiceWorker = async () => {
   if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+    const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    if (isLocalhost) {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(registrations.map((registration) => registration.unregister()));
+      return;
+    }
     try {
       const registration = await navigator.serviceWorker.register('/sw.js')
       console.log('SW registered: ', registration)

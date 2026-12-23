@@ -16,7 +16,7 @@ export async function generateCityPages() {
   return cities.map(city => ({
     slug: city.slug,
     metadata: {
-      title: `نايت كلوب ${city.name} - أفضل النوادي الليلية في ${city.name} 2026`,
+      title: `نايت كلوب ${city.name} - أفضل النوادي الليلية في ${city.name} 2027`,
       description: `اكتشف أفضل نايت كلوب في ${city.name}! أسعار من 2000 جنيه، VIP من 4500 جنيه. احجز الآن!`,
       keywords: [`نايت كلوب ${city.name}`, `nightclub ${city.nameEn}`, `أسعار نايت كلوب ${city.name}`]
     } as Metadata
@@ -36,7 +36,7 @@ export async function generateClubPages() {
   return clubs.map(club => ({
     slug: club.slug,
     metadata: {
-      title: `${club.name} - نايت كلوب ${club.location} | أسعار وحجز 2026`,
+      title: `${club.name} - نايت كلوب ${club.location} | أسعار وحجز 2027`,
       description: `زور ${club.name} في ${club.location}! أفضل الأجواء والخدمة. احجز طاولتك الآن!`,
       keywords: [`${club.name}`, `نايت كلوب ${club.location}`, `حجز ${club.name}`]
     } as Metadata

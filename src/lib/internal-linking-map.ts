@@ -143,16 +143,16 @@ export const INTERNAL_LINKING_MAP = {
   // Blog Pages
   'blog/ultimate-guide-egypt-nightlife': {
     outgoing: [
-      { url: '/prices/cairo', anchor: 'أسعار 2026', context: 'current pricing' },
+      { url: '/prices/cairo', anchor: 'أسعار 2027', context: 'current pricing' },
       { url: '/guides/booking', anchor: 'دليل الحجز', context: 'booking guide' },
       { url: '/places', anchor: 'أفضل الملاهي', context: 'best venues' },
-      { url: '/blog/best-nightclubs-egypt-2026', anchor: 'أفضل النوادي 2026', context: 'best clubs' },
+      { url: '/blog/best-nightclubs-egypt-2027', anchor: 'أفضل النوادي 2027', context: 'best clubs' },
       { url: '/blog/booking-guide-egypt', anchor: 'دليل الحجز التفصيلي', context: 'detailed booking' }
     ],
-    incoming: ['home', 'blog/best-nightclubs-egypt-2026']
+    incoming: ['home', 'blog/best-nightclubs-egypt-2027']
   },
 
-  'blog/best-nightclubs-egypt-2026': {
+  'blog/best-nightclubs-egypt-2027': {
     outgoing: [
       { url: '/places', anchor: 'جميع الملاهي', context: 'all venues' },
       { url: '/prices/cairo', anchor: 'الأسعار', context: 'pricing' },
@@ -313,5 +313,5 @@ export const CONVERSION_FUNNEL_LINKS = {
   awareness: ['home', 'blog/ultimate-guide-egypt-nightlife'],
   consideration: ['prices/cairo', 'locations/cairo', 'reviews/cairo'],
   decision: ['guides/booking', 'pricing-booking', 'contact'],
-  action: ['tel:+201055599706', 'https://wa.me/201055599706']
+  action: ['tel:01055599706', 'https://wa.me/201055599706']
 }

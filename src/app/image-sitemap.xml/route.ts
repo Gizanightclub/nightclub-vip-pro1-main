@@ -31,10 +31,10 @@ export async function GET() {
     },
 
     {
-      url: `${baseUrl}/images/nightparity2026.png`,
-      caption: 'Night Party 2026 - حفلات نايت كلوب مصر',
+      url: `${baseUrl}/images/HAPPY NEW YEAR 2027.png`,
+      caption: 'Night Party 2027 - حفلات نايت كلوب مصر',
       location: 'القاهرة، مصر',
-      title: 'Night Party 2026'
+      title: 'Night Party 2027'
     },
 
     // صور المعرض والحفلات

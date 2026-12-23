@@ -7,6 +7,7 @@ import { places } from "@/lib/places";
 const city = "القاهرة";
 
 const cairoPlaces = places.filter((place) => 
+  place.slug === "ovid-club" ||
   place.location.toLowerCase().includes("القاهرة") || 
   place.location.toLowerCase().includes("الجيزة") ||
   place.location.toLowerCase().includes("الجيزه") ||
@@ -19,15 +20,15 @@ export default function CairoPlacesPage() {
     <>
       <SEOUnified
         pageType="places"
-        customTitle="🏙️ نايت كلوب القاهرة 2026 | أحسن سهرات VIP في القاهرة والجيزة | أسعار تبدأ من 750 جنيه"
-        customDescription="🏙️ شوف أحسن نوادي السهر في القاهرة والجيزة 2026! احجز VIP بسرعة واستمتع بجو فاخر وخدمة VIP على أعلى مستوى."
+        customTitle="🏙️ نايت كلوب القاهرة 2027 | أحسن سهرات VIP في القاهرة والجيزة | أسعار تبدأ من 750 جنيه"
+        customDescription="🏙️ شوف أحسن نوادي السهر في القاهرة والجيزة 2027! احجز VIP بسرعة واستمتع بجو فاخر وخدمة VIP على أعلى مستوى."
         customKeywords={[
           "نايت كلوب القاهرة", "أفضل نايت كلوب في القاهرة", "حجز نايت كلوب في القاهرة",
           "سهرات القاهرة", "نايت كلوب الجيزة", "نايت كلوب العجوزة", "نايت كلوب الزمالك",
           "nightclub Cairo", "Cairo nightlife", "VIP nightclub Cairo", "حجز VIP القاهرة",
           "أرخص نايت كلوب القاهرة", "سهرات فاخرة القاهرة", "وسط القاهرة", "القاهرة السياحية",
           "مطاعم القاهرة", "سهرات القاهرة الليلية", "حجز سريع القاهرة", "نايت كلوب وسط البلد",
-          "سهرات القاهرة 2026", "القاهرة ديسكو", "كباريه القاهرة", "ديسكو القاهرة",
+          "سهرات القاهرة 2027", "القاهرة ديسكو", "كباريه القاهرة", "ديسكو القاهرة",
           "حفلات ليلية القاهرة", "ترفيه ليلي القاهرة", "نوادي ليلية القاهرة",
            "Stage Cairo Club",
           "Cash Cairo",
@@ -46,7 +47,7 @@ export default function CairoPlacesPage() {
           "سهرات القاهرة الليلية",
           "حجز سريع القاهرة",
           "نايت كلوب وسط البلد",
-          "سهرات القاهرة 2024",
+          "سهرات القاهرة 2027",
           "القاهرة ديسكو",
           "كباريه القاهرة",
           "ديسكو القاهرة",
@@ -77,7 +78,7 @@ export default function CairoPlacesPage() {
               <article className="p-4 bg-black/50 rounded-xl">
                 <h3 className="text-lg font-semibold text-white mb-2">❓ إزاي أحجز نايت كلوب في مصر؟</h3>
                 <p className="text-gray-200 text-sm">
-                  ادخل على موقعنا Night Club Egypt، اختار النادي (مثلاً Stage Cairo Club أو Cash Cairo)، واضغط احجز الآن. تتأكد من السعر ثم تواصل عبر واتساب على +201055599706.
+                  ادخل على موقعنا Night Club Egypt، اختار النادي (مثلاً Stage Cairo Club أو Cash Cairo)، واضغط احجز الآن. تتأكد من السعر ثم تواصل عبر واتساب على 01055599706.
                 </p>
               </article>
               <article className="p-4 bg-black/50 rounded-xl">
@@ -108,10 +109,10 @@ export default function CairoPlacesPage() {
 
           <section className="mt-10 text-center">
             <a
-              href="tel:+201055599706"
+              href="tel:01055599706"
               className="inline-block rounded-xl bg-gradient-to-r from-green-500 to-emerald-500 px-8 py-3 font-bold text-white hover:shadow-lg hover:shadow-green-500/50 transition"
             >
-              اتصل الآن +201055599706 للحجز السريع
+              اتصل الآن 01055599706 للحجز السريع
             </a>
             <a
               href="https://wa.me/201055599706?text=%D8%A3%D8%AF%D9%88%D8%AF+%D8%AD%D8%AC%D8%B2%D8%A9+%D9%86%D8%A7%D9%8A%D8%AA+%D9%83%D9%84%D9%88%D8%A8"

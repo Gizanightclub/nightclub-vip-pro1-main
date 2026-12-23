@@ -7,18 +7,18 @@ export const EEAT_OPTIMIZATION = {
     name: "Ahmed Hassan",
     credentials: "خبير في صناعة الترفيه الليلي في مصر منذ 2015",
     experience: "أكثر من 8 سنوات في إدارة أفضل النوادي الليلية في القاهرة",
-    publications: ["دليل السهرات في مصر 2026", "أسعار نايت كلوب القاهرة"],
+    publications: ["دليل السهرات في مصر 2027", "أسعار نايت كلوب القاهرة"],
     socialProof: {
       reviews: "أكثر من 5000 تقييم إيجابي",
       clients: "خدمة أكثر من 100,000 زائر سنوياً",
-      awards: "أفضل نادي ليلي في القاهرة 2025"
+      awards: "أفضل نادي ليلي في القاهرة 2027"
     }
   },
 
   // Expertise signals
   expertiseSignals: {
     contentDepth: "محتوى شامل يغطي جميع جوانب السهرات في مصر",
-    dataAccuracy: "أسعار محدثة 2026، معلومات موثوقة",
+    dataAccuracy: "أسعار محدثة 2027، معلومات موثوقة",
     industryKnowledge: "معرفة عميقة بسوق الترفيه الليلي المصري",
     technicalSkills: "خبرة في تحسين محركات البحث والتسويق الرقمي"
   },

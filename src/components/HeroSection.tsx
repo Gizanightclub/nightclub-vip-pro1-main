@@ -62,7 +62,7 @@ const HeroSection = () => {
           {/* النصوص */}
           <div className="text-center mt-5 lg:mt-0 lg:text-right">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               className="mb-5"
@@ -74,7 +74,7 @@ const HeroSection = () => {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
               className="text-5xl md:text-6xl font-bold mb-4 text-white"
@@ -85,9 +85,9 @@ const HeroSection = () => {
               <span className="text-yellow-400">VIP</span>
             </motion.h1>
 
-            {/* 2026 بدل العد التنازلي */}
+            {/* 2027 بدل العد التنازلي */}
             <motion.div
-              initial={{ opacity: 0, y: 10 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.35 }}
               className="mb-4"
@@ -95,7 +95,7 @@ const HeroSection = () => {
               <div className="inline-block bg-transparent border border-transparent text-sky-200 rounded-xl px-4 py-2 text-center">
                 <div className="flex items-center justify-center sm:justify-start">
                   <Image
-                    src="/images/nightparity2026.png"
+                    src="/images/HAPPY NEW YEAR 2027.png"
                     alt="سهرات مستمرة"
                     width={500}
                     height={150}
@@ -103,42 +103,39 @@ const HeroSection = () => {
                     priority
                   />
                 </div>
-                <div className="text-xs mt-2">افضل شركه حجز سهرات في مصر  🔥</div>
+                <div className="text-xs mt-2">كل عام وأنتم بخير 2027 مع افضل العروض والأسعار</div>
               </div>
             </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
+            <motion.p
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-lg mb-15 text-gray-300 leading-relaxed"
             >
-              <p>أفضل شركة حجز نايت كلوب في مصر! 🔥</p>
-              <p>نحن نوفّر لك أفضل السهرات 🎉</p>
-              <p>الحفلات، والفعاليات بكل سهولة وأمان.</p>
-              <p>يرجى العلم أننا مكتب سياحي لسهرات</p>
-              <p>ليس نشاط غير قانوني أو احتيالي. وله لنا فروع أخرى ❤️</p>
-              <p>تواصل معنا عبر واتساب واحجز مكانك فورًا 📲</p>
-              <div className="flex flex-col sm:flex-row gap-2 justify-center sm:justify-start mt-2">
-                <a
-                  href="tel:+201055599706"
-                  className="text-yellow-400 hover:text-yellow-300 transition-colors font-bold"
-                >
-                  01055599706
-                </a>
-                <span className="text-gray-400">|</span>
-                <a
-                  href="tel:+201268110562"
-                  className="text-cyan-400 hover:text-cyan-300 transition-colors font-bold"
-                >
-                  01286110562
-                </a>
-              </div>
-            </motion.div>
+              أفضل شركة حجز في مصر! 🔥
+              <br />
+              نحن نوفّر لك أفضل السهرات 🎉
+              <br />
+              الحفلات، والفعاليات بكل سهولة وأمان.
+              <br />
+              <span>يرجى العلم أننا مكتب سياحي لسهرات</span>
+              <br />
+              <span>ليس نشاط غير قانوني أو احتيالي. وليس لنا فروع أخرى ❤️</span>
+              <br />
+              تواصل معنا عبر واتساب واحجز مكانك فورًا 📲
+              <br />
+              <a
+                href="tel:+201055599706"
+                className="text-yellow-400 hover:text-yellow-300 transition-colors"
+              >
+                01055599706
+              </a>
+            </motion.p>
 
             {/* الأزرار */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-col sm:flex-row gap-4 justify-center"
@@ -175,7 +172,7 @@ const HeroSection = () => {
           {/* المميزات */}
           <div className="space-y-8 mt-10">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
               className="grid grid-cols-2 gap-4"

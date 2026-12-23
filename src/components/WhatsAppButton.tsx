@@ -23,7 +23,7 @@ const WhatsAppButton = ({
   const [showWelcomeBanner, setShowWelcomeBanner] = useState(false);
   const [hasInteracted, setHasInteracted] = useState(false);
   const [typedText, setTypedText] = useState("");
-  const fullText = "خدمة العملاء متاحة الآن للحجز - سهرتك في جميع الأماكن";
+  const fullText = "كل عام وأنتم بخير 2027 - أفضل العروض والأسعار تبدأ من 750 جنيه للحجز";
 
   useEffect(() => {
     // إظهار الأزرار بعد 2 ثانية من تحميل الصفحة
@@ -51,23 +51,14 @@ const WhatsAppButton = ({
       return;
     }
 
-    let index = 0;
-    const typedTimer = setInterval(() => {
-      index++;
-      setTypedText(fullText.slice(0, index));
+    setTypedText(fullText);
 
-      if (index === fullText.length) {
-        clearInterval(typedTimer);
+    const closeTimer = setTimeout(() => {
+      setShowWelcomeBanner(false);
+      setHasInteracted(true);
+    }, 8000);
 
-        // إخفاء البانر بعد 6 ثواني من اكتمال الكتابة
-        setTimeout(() => {
-          setShowWelcomeBanner(false);
-          setHasInteracted(true);
-        }, 6000);
-      }
-    }, 60);
-
-    return () => clearInterval(typedTimer);
+    return () => clearTimeout(closeTimer);
   }, [showWelcomeBanner, fullText]);
 
   const handleWhatsAppClick = () => {
@@ -107,7 +98,7 @@ const WhatsAppButton = ({
 
     // تنسيق رقم الهاتف
     const formattedPhone = phoneNumber.startsWith('+') ? phoneNumber.slice(1) : phoneNumber;
-    const message = "مرحباً، عاوز معرفة الأسعار والحجز والعروض المتاحة! 🎉";
+    const message = "🎉 كل عام وأنتم بخير 2027! عاوز أعرف أفضل العروض والأسعار المتاحة للحجز في نايت كلوب مصر.";
     const whatsappUrl = `https://wa.me/${formattedPhone}?text=${encodeURIComponent(message)}`;
 
     console.log('📱 رابط الواتساب:', whatsappUrl);

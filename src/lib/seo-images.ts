@@ -6,7 +6,7 @@ export const PLACE_SEO_IMAGES: Record<string, string> = {
   "tango-club": "/images/nightclubeg2.jpg",
 
   // Vieena Club
-  "vieena-club": "/images/2025-04-19.webp",
+  "vieena-club": "/images/VIEENA CLUB 01055599706.webp",
 
   // Cash Cairo
   "cash-cairo": "/images/Cash Cairo.webp",
@@ -30,7 +30,7 @@ export const PLACE_SEO_IMAGES: Record<string, string> = {
   "rovi-club": "/images/ROVI Club1.png",
 
   // Fox Club
-  "fox-club": "/images/2026-03-29.webp",
+  "fox-club": "/images/2027-03-29.webp",
 
   // Royal King (was Aowtar Club)
   "royal-king": "/images/royal-king-promo.webp",
@@ -39,7 +39,7 @@ export const PLACE_SEO_IMAGES: Record<string, string> = {
   "maluonaerr-club": "/images/naloner.jpg",
 
   // Nox Club
-  "nox-club": "/images/nox club 01286110562.jpg",
+  "nox-club": "/images/nox club 01055599706.jpg",
 
   // King Club
   "king-club": "/images/nightclubeg.jpg",
@@ -57,7 +57,7 @@ export const PLACE_SEO_IMAGES: Record<string, string> = {
   "sansee-club": "/images/سانسي كلوب.png",
 
   // Disco NoX Club
-  "disco-nox-club": "/images/nox club 01286110562.jpg",
+  "disco-nox-club": "/images/nox club 01055599706.jpg",
 
   // Kalije Night Club
   "kalije-night-club": "/images/Kalije Night Club.jpg",

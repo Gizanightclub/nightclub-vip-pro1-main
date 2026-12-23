@@ -149,14 +149,14 @@ export default function Footer() {
                 href="tel:+201055599706"
               >
                 <Phone className="w-4 h-4" />
-                <span>01055599706</span>
+                <span>+201055599706</span>
               </motion.a>
               <motion.a
                 className="footer-item flex items-center gap-2 text-white hover:text-yellow-400"
-                href="mailto:nightclub2026@gmail.com"
+                href="mailto:nightclub2027@gmail.com"
               >
                 <Mail className="w-4 h-4" />
-                <span>nightclub2026@gmail.com</span>
+                <span>nightclub2027@gmail.com</span>
               </motion.a>
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function Footer() {
         {/* Copyright */}
         <motion.div className="footer-item pt-6 md:pt-8 border-t border-purple-500/20 text-center">
           <p className="text-white text-sm hover:text-yellow-400">
-            © {new Date().getFullYear()} Night Club VIP. جميع الحقوق محفوظة.
+            © 2027 Night Club VIP. جميع الحقوق محفوظة.
           </p>
         </motion.div>
       </div>

@@ -9,22 +9,9 @@ import { Phone, MessageCircle, Calendar, Star } from 'lucide-react'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'أسعار نايت كلوب القاهرة - دليل الأسعار 2026',
-  description: 'أسعار نايت كلوب القاهرة 2026: 1000 جنيه للدخول العادي، 1500 جنيه لـ VIP. احجز الآن واستمتع!',
-  keywords: [
-    'أسعار نايت كلوب القاهرة',
-    'كم سعر دخول نايت كلوب',
-    'أسعار VIP القاهرة',
-    'أسعار سهرات القاهرة',
-    'باقات نايت كلوب القاهرة',
-    'حجز نايت كلوب القاهرة',
-    'كلفة VIP في القاهرة',
-    'أسعار ديسكو القاهرة',
-    'nightclub prices Cairo',
-    'VIP table Cairo price',
-    'Cairo nightlife prices',
-    'club ticket prices Egypt'
-  ]
+  title: 'أسعار نايت كلوب القاهرة - دليل الأسعار 2027',
+  description: 'أسعار نايت كلوب القاهرة 2027: 1000 جنيه للدخول العادي، 1500 جنيه لـ VIP. احجز الآن واستمتع!',
+  keywords: ['أسعار نايت كلوب القاهرة', 'كم سعر دخول نايت كلوب', 'أسعار VIP القاهرة']
 }
 
 export default function CairoPrices() {
@@ -36,7 +23,7 @@ export default function CairoPrices() {
         {/* Header Section */}
         <div className="text-center mb-12">
           <Badge variant="secondary" className="mb-4 bg-yellow-500/20 text-yellow-400 border-yellow-500/30">
-            دليل الأسعار 2026
+            دليل الأسعار 2027
           </Badge>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             أسعار نايت كلوب القاهرة
@@ -156,7 +143,7 @@ export default function CairoPrices() {
                 احجز عبر الواتساب
               </Button>
             </Link>
-            <Link href="tel:+201055599706">
+            <Link href="tel:01055599706">
               <Button
                 size="lg"
                 variant="outline"

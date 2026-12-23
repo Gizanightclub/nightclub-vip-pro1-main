@@ -118,32 +118,20 @@ const BookingForm = ({
     const totalPrice = basePrice - discountAmount;
 
     const message = `
-🎉*طلب حجز جديد - Night Club Egypt*🎉
+🎉 *كل عام وأنتم بخير بمناسبة العام الجديد 2027* 🎉
+🎉 *طلب حجز جديد - Night Club Egypt* 🎉
 
-📌 *تفاصيل الحجز*
-👤 الاسم: ${name}
-📞 الهاتف: ${phone}
-📅 التاريخ: ${date}
-${placeName ? `🏢 المكان: ${placeName}` : ""}
+👤 *الاسم:* ${name}
+📞 *الهاتف:* ${phone}
+📅 *التاريخ:* ${date}
+${placeName ? `📍 *المكان:* ${placeName}` : ""}
+🎫 *الباقة:* ${pkg.title}
+👥 *عدد الأشخاص:* ${guestCount}
 
-💼 نوع الباقة: ${pkg.title}
-👥 عدد الأشخاص: ${guestCount}
+💰 *الإجمالي:* ${totalPrice} جنيه
 
-💰 السعر الأساسي: ${basePrice} جنيه
-${discountCode ? `🏷️ كود الخصم: ${discountCode}` : ""}
-${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} جنيه (${appliedDiscount * 100}%)` : ""}
-
-✅ *الإجمالي: ${totalPrice} جنيه*
-
-----------------------
-⚠️ يرجى الاتصال قبل أن تتحرك أو يتم تأكيد الحجز.
-📞 اتصل الآن على: 01055599706
-📞 أو: 01286110562
-
-يرجى التواصل أولاً للتأكيد قبل أي حجز غير مدفوع.
-----------------------
-شكراً لاختياركم Night Club Egypt 🎉
-استمتعوا بأجمل الأوقات! ✨`.trim();
+*يرجى الاتصال على 01055599706 وإرسال اللوكيشن للمكان قبل التحرك.*
+`.trim();
 
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/201055599706?text=${encodedMessage}`;

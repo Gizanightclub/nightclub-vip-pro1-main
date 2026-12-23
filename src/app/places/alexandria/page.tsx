@@ -1,4 +1,4 @@
-﻿import Navigation from "@/components/Navigation";
+import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SEOUnified from "@/components/SEOUnified";
 import Link from "next/link";
@@ -30,7 +30,7 @@ export default function AlexandriaPlacesPage() {
         pageType="places"
         customTitle="الإسكندرية غير متاحة الآن - Night Club Egypt"
         customDescription="لا يوجد حالياً نوادي في الإسكندرية. لدينا فقط أماكن في القاهرة، الجيزة، العجوزة، الزمالك، والمهندسين."
-        customKeywords={['الإسكندرية غير متاحة', 'لا يوجد أماكن', 'القاهرة فقط', 'الزمالك', 'العجوزة', 'المهندسين', 'نايت كلوب الإسكندرية', 'أندية الإسكندرية', 'أجواء ليلية الإسكندرية', 'حجز نايت كلوب الإسكندرية', 'nightclub Alexandria', 'Alexandria nightlife', 'club tickets Alexandria']}
+        customKeywords={['الإسكندرية غير متاحة', 'لا يوجد أماكن', 'القاهرة فقط', 'الزمالك', 'العجوزة', 'المهندسين']}
         customImage="https://www.nightclubegypt.com/images/nightclubegypt.com1.jpg"
         customUrl="https://www.nightclubegypt.com/places/alexandria"
       />
@@ -43,7 +43,7 @@ export default function AlexandriaPlacesPage() {
             <p className="text-gray-300 mb-6">لدينا فقط أماكن في القاهرة، الجيزة، العجوزة، الزمالك، والمهندسين.</p>
             <div className="flex flex-col gap-4 sm:flex-row justify-center">
               <Link href="/places/cairo" className="rounded-xl bg-cyan-500 px-6 py-3 text-white font-bold hover:bg-cyan-400 transition">عرض أماكن القاهرة</Link>
-              <a href="tel:+201055599706" className="rounded-xl bg-amber-400 px-6 py-3 text-slate-950 font-bold hover:bg-amber-300 transition">اتصل الآن +201055599706</a>
+              <a href="tel:01055599706" className="rounded-xl bg-amber-400 px-6 py-3 text-slate-950 font-bold hover:bg-amber-300 transition">اتصل الآن 01055599706</a>
             </div>
           </div>
         </div>

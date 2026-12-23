@@ -5,7 +5,7 @@ export default function NightClubZamalek() {
     <>
       <SEOUnified
         pageType="places"
-        customTitle="نايت كلوب الزمالك - أفضل النوادي الليلية في الزمالك 2026"
+        customTitle="نايت كلوب الزمالك - أفضل النوادي الليلية في الزمالك 2027"
         customDescription="استمتع بأفضل نايت كلوب في الزمالك! أجواء فاخرة، موسيقى عالمية، وراقصات محترفات. أسعار VIP من 1500 جنيه. احجز طاولتك الآن! 🎉"
         customKeywords={[
           "نايت كلوب الزمالك",
@@ -34,7 +34,7 @@ export default function NightClubZamalek() {
           <div className="bg-green-100 p-6 rounded-lg my-6">
             <h3 className="text-xl font-semibold mb-2">احجز في الزمالك</h3>
             <p>استمتع بأفضل الأجواء في قلب القاهرة.</p>
-            <a href="tel:+201055599706" className="bg-green-600 text-white px-4 py-2 rounded mt-2 inline-block">اتصل الآن</a>
+            <a href="tel:01055599706" className="bg-green-600 text-white px-4 py-2 rounded mt-2 inline-block">اتصل الآن</a>
           </div>
         </div>
       </div>

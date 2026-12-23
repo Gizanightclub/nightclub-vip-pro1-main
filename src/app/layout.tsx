@@ -6,7 +6,7 @@ import LogoStructuredData from "../components/LogoStructuredData";
 import SEOUnified from "../components/SEOUnified";
 import StructuredData from "../components/StructuredData";
 import GoogleAnalytics from "../components/GoogleAnalytics";
-
+import BackgroundAudio from "@/components/BackgroundAudio";
 import { VideoProvider } from "@/context/VideoContext";
 
 // 👇 تحسين الخطوط العربية والإنجليزية مع preload لتحسين الأداء
@@ -40,19 +40,19 @@ export const viewport: Viewport = {
 // 👇 Metadata محسن شامل لـ SEO مع كلمات مفتاحية باللهجة المصرية
 export const metadata: Metadata = {
   title: {
-    default: "🔥 أفضل نايت كلوب في مصر 2026 - أسعار تبدأ من 750 جنيه | احجز الآن",
+    default: "🔥 أفضل نايت كلوب في مصر 2027 - أسعار تبدأ من 750 جنيه | احجز الآن",
     template: "%s | Night Club Egypt - أفضل نايت كلوب في مصر"
   },
-  description: "🔥 نايت كلوب من الآخر في مصر 2026! أحلى أجواء وسهرات مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح 🎶 خدمة VIP فخمة، رقص شرقي وديسكو، DJs عالميين. الأسعار تبدأ من 750 جنيه بس 💸 في القاهرة، الجيزة، العجوزة، الشيخ زايد، الزمالك. احجز دلوقتي 📞 01055599706 | 01286110562",
+  description: "🔥 نايت كلوب من الآخر في مصر 2027! أحلى أجواء وسهرات مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح 🎶 خدمة VIP فخمة، رقص شرقي وديسكو، DJs عالميين. الأسعار تبدأ من 750 جنيه بس 💸 في القاهرة، الجيزة، العجوزة، الشيخ زايد، الزمالك. احجز دلوقتي 📞 01055599706",
 
   // 👇 كلمات مفتاحية محسنة باللهجة المصرية ومنظمة بشكل أفضل
   keywords: [
     // الكلمات الأساسية باللهجة المصرية
     "نايت كلوب مصر", "أفضل نايت كلوب في مصر", "نايت كلوب القاهرة", "ارخص نايت كلوب",
-    "حجز نايت كلوب", "سهرات نايت كلوب", "اسعار نايت كلوب", "نايت كلوب VIP", "نايت كلوب ","nightclub",'نايت كلوب مصر 2026', 'أفضل نايت كلوب',
+    "حجز نايت كلوب", "سهرات نايت كلوب", "اسعار نايت كلوب", "نايت كلوب VIP", "نايت كلوب ","nightclub",'نايت كلوب مصر 2027', 'أفضل نايت كلوب',
     'حفلات ليلية فاخرة',"ارخص نايت كلوب","نايت كلوب","نيت كلوب","نايت كلاب","حجز نايت كلوب","نايتات مصر","كلوبات مصر",
     "نايت كلوب مصر", "أفضل نايت كلوب في مصر", " سهرات نايت كلوب", "اسعار نايت كلوب", "Night Club", "نايت كلوب", "ارخص نايت كلوب",
-   "سهرات خليجي", "نايت", "سهرات ديسكو", "كباريه", "ديسكو", "nightclub", "نايت كلوب القاهره", "نايت كلوب في الجيزه","نايت كلوب مصر 2026",
+   "سهرات خليجي", "نايت", "سهرات ديسكو", "كباريه", "ديسكو", "nightclub", "نايت كلوب القاهره", "نايت كلوب في الجيزه","نايت كلوب مصر 2027",
    "أفضل نايت كلوب في مصر", "ملهى ليلي VIP", "نادي ليلي فاخر", "Night Club Egypt", "احجز نايت كلوب", "حفلات ليلية فاخرة", "سهرات مميزة مصر",
     'سهرات VIP', 'ملهى ليلي راقي', 'ديسكو القاهرة',"كباريه","نايت كلوب مفتوح الان","كلوب مصر","نادي نايت ",
     'nightclub Egypt', 'Cairo nightlife', 'VIP nightclub', "club night club","club", "night club","egypt club","the nightclub",
@@ -113,7 +113,7 @@ export const metadata: Metadata = {
     
     // كلمات الحجز والدفع
     "احجز نايت كلوب مصر", "أسعار 750 جنيه", "باقة VIP 1500", "حجز فوري", "دفع InstaPay",
-    "حجز واتساب", "رقم الحجز", "01055599706", "01286110562", "WhatsApp nightclub", "booking form"
+    "حجز واتساب", "رقم الحجز", "01055599706", "WhatsApp nightclub", "booking form"
   ].join(", "),
 
   authors: [{ name: "Night Club Egypt", url: "https://www.nightclubegypt.com" }],
@@ -153,7 +153,7 @@ export const metadata: Metadata = {
     "rating": "general",
     "revisit-after": "1 days",
     "distribution": "global",
-    "copyright": "Night Club Egypt 2025",
+    "copyright": "Night Club Egypt 2027",
     "format-detection": "telephone=yes",
     "mobile-web-app-capable": "yes",
     "apple-mobile-web-app-capable": "yes",
@@ -163,8 +163,8 @@ export const metadata: Metadata = {
 
   // 👇 تحسين Open Graph للمشاركة على الشبكات الاجتماعية
   openGraph: {
-    title: "🔥 Night Club Egypt | أفضل نايت كلوب في مصر 2026 - أسعار من 750 جنيه",
-    description: "🎉 استمتع بأفضل سهرة ليلية في مصر مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح! حفلات فاخرة وخدمة VIP استثنائية في القاهرة، الجيزة، العجوزة، الشيخ زايد. أسعار تبدأ من 750 جنيه. احجز الآن 📞 01055599706 أو 01286110562",
+    title: "🔥 Night Club Egypt | أفضل نايت كلوب في مصر 2027 - أسعار من 750 جنيه",
+    description: "🎉 استمتع بأفضل سهرة ليلية في مصر مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح! حفلات فاخرة وخدمة VIP استثنائية في القاهرة، الجيزة، العجوزة، الشيخ زايد. أسعار تبدأ من 750 جنيه. احجز الآن 📞 01055599706",
     type: "website",
     url: "https://www.nightclubegypt.com",
     siteName: "Night Club Egypt",
@@ -202,18 +202,18 @@ export const metadata: Metadata = {
         type: "video/mp4",
       }
     ],
-    emails: ["nightclub2026@gmail.com"],
-    phoneNumbers: ["+201055599706", "+201286110562"],
+    emails: ["nightclub2027@gmail.com"],
+    phoneNumbers: ["+201055599706"],
     ttl: 604800, // 7 days
   },
 
   // 👇 تحسين Twitter Cards للمشاركة على تويتر
   twitter: {
     card: "summary_large_image",
-    site: "nightclub2026@gmail.com",
-    creator: "nightclub2026@gmail.com",
-    title: "🔥 Night Club Egypt | أفضل نايت كلوب في مصر 2025 - احجز الآن!",
-    description: "🎉 تجربة ليلية لا تُنسى! حفلات فاخرة مع أشهر النجوم، VIP خدمة، موسيقى عالمية في القاهرة والجيزة والعجوزة والشيخ زايد. أسعار من 750 جنيه. احجز: 01055599706 أو 01286110562 🔥",
+    site: "nightclub2027@gmail.com",
+    creator: "nightclub2027@gmail.com",
+    title: "🔥 Night Club Egypt | أفضل نايت كلوب في مصر 2027 - احجز الآن!",
+    description: "🎉 تجربة ليلية لا تُنسى! حفلات فاخرة مع أشهر النجوم، VIP خدمة، موسيقى عالمية في القاهرة والجيزة والعجوزة والشيخ زايد. أسعار من 750 جنيه. احجز: 01055599706 🔥",
     images: {
       url: "https://www.nightclubegypt.com/images/logo-seo-1200x1200.png",
       alt: "Night Club Egypt - أفضل نايت كلوب في مصر",
@@ -309,7 +309,7 @@ export default function RootLayout({
                 "https://www.facebook.com/profile.php?id=61560900837183",
                 "https://www.instagram.com/night_club_5star",
                 "https://www.tiktok.com/@night.club993?_t=ZS-8yvVCVK9A5R&_r=1",
-                "https://wa.me/201221675028",
+                "https://wa.me/201055599706?countryCode=20&countryName=EG&phoneNumber=1055599706",
               ]
             }),
           }}
@@ -350,7 +350,7 @@ export default function RootLayout({
           name="Night Club Egypt"
           url="https://www.nightclubegypt.com"
           logo="https://www.nightclubegypt.com/images/logo-seo-1200x1200.webp"
-          description="أفضل نايت كلوب في مصر لعام 2025 - حفلات ليلية فاخرة بأسعار تبدأ من 750 جنيه. خدمة VIP استثنائية مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح في القاهرة، الجيزة، العجوزة، الشيخ زايد."
+          description="أفضل نايت كلوب في مصر لعام 2027 - حفلات ليلية فاخرة بأسعار تبدأ من 750 جنيه. خدمة VIP استثنائية مع أشهر النجوم: رحمة محسن، عصام صاصا، بوسي، روح في القاهرة، الجيزة، العجوزة، الشيخ زايد."
           address={{
             "streetAddress": "كورنيش النيل، العجوزة",
             "addressLocality": "الجيزة",
@@ -359,30 +359,16 @@ export default function RootLayout({
           }}
           contactPoint={{
             "telephone": "+201055599706",
-            "contactPoint": [{
-              "@type": "ContactPoint",
-              "telephone": "+201055599706",
-              "contactType": "customer support",
-              "areaServed": "EG",
-              "availableLanguage": ["Arabic", "English"]
-            }, {
-              "@type": "ContactPoint",
-              "telephone": "+201286110562",
-              "contactType": "booking",
-              "areaServed": "EG",
-              "availableLanguage": ["Arabic", "English"]
-            }],
-            "email": "nightclub2026@gmail.com",
+            "email": "nightclub2027@gmail.com",
             "contactType": "customer service",
             "availableLanguage": ["Arabic", "English"]
           }}
           sameAs={[
             "https://www.facebook.com/profile.php?id=61560900837183",
-            "https://www.facebook.com/people/%D9%83%D8%A7%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D9%87-Night-Club/61569297924042/",
+            "https://www.facebook.com/people/%D9%83%D8%A8%D8%A7%D8%B1%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D9%87-Night-Club/61569297924042/",
             "https://www.instagram.com/night_club_5star",
             "https://www.tiktok.com/@night.club993?_t=ZS-8yvVCVK9A5R&_r=1",
             "https://wa.me/201055599706?countryCode=20&countryName=EG&phoneNumber=1055599706",
-            "https://wa.me/201286110562?countryCode=20&countryName=EG&phoneNumber=1286110562",
             "https://maps.app.goo.gl/E5R8oXS1WQfgZ5W66"
           ]}
         />
@@ -394,6 +380,7 @@ export default function RootLayout({
         <SEOUnified pageType="home" />
 
         <VideoProvider>
+          <BackgroundAudio src="/videos/dj.m4a" volume={0.05} />
           {children}
         </VideoProvider>
 

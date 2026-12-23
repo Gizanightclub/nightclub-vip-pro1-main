@@ -44,7 +44,7 @@ const Navigation = () => {
   const navItems = [
     { name: "الرئيسية", href: "/", icon: Home, seo: "نايت كلوب أرخص أفضل مصر" },
     { name: "الأماكن", href: "/places", icon: Music, seo: "أماكن السهر VIP في مصر" },
-    { name: "الأسعار", href: "/prices/cairo", icon: DollarSign, seo: "أسعار نايت كلوب القاهرة 2026" },
+    { name: "الأسعار", href: "/prices/cairo", icon: DollarSign, seo: "أسعار نايت كلوب القاهرة 2027" },
     { name: "التقييمات", href: "/reviews/cairo", icon: Star, seo: "تقييمات نايت كلوب القاهرة" },
     { name: "دليل الحجز", href: "/guides/booking", icon: Crown, seo: "دليل حجز نايت كلوب مصر" },
     { name: "الفيديوهات", href: "/places/nightclub-videos", icon: Video, seo: "فيديوهات نايت كلوب طرب شعبي" },
@@ -150,7 +150,7 @@ const Navigation = () => {
     <>
       {/* Main Navigation */}
       <motion.nav
-        initial={{ y: -100, opacity: 0 }}
+        initial={false}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6 }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${

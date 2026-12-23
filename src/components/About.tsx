@@ -88,7 +88,7 @@ const About = () => {
           </Badge>
           <h2 className="text-4xl md:text-6xl font-bold mb-6 text-white">
             <span className="text-yellow-400 sm:text-transparent sm:bg-clip-text sm:bg-gradient-to-r sm:from-yellow-400 sm:to-yellow-600">عن أفضل نايت كلوب</span> 
-            <span className="block text-yellow-400">خدمات VIP وأسعار مميزة 2026</span>
+            <span className="block text-yellow-400">خدمات VIP وأسعار مميزة 2027</span>
           </h2>
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
            نقدم لكم افضل السهرات و افضل البروجرام يومي و افضل النجوم الطرب الشعبي و افضل الرقصات مع اجواء سحره

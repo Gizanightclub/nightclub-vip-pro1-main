@@ -171,7 +171,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.75,
     },
     {
-      url: `${baseUrl}/blog/best-nightclubs-egypt-2026/`,
+      url: `${baseUrl}/blog/best-nightclubs-egypt-2027/`,
       lastModified,
       changeFrequency: 'weekly' as const,
       priority: 0.7,

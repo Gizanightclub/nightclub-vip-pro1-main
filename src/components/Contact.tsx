@@ -131,24 +131,19 @@ const handleSubmit = (e: React.FormEvent) => {
 
   // 🎯 رسالة واتساب موحدة التنسيق
   const whatsappMessage = `
- *🎊 طلب حجز جديد – Night Club Egypt 2026! 🎊*
+🎉 *كل عام وأنتم بخير بمناسبة العام الجديد 2027* 🎉
+🎉 *طلب حجز جديد - Night Club Egypt* 🎉
 
-📌 *تفاصيل الحجز*
-👤 الاسم: ${formData.name}
-📞 رقم الهاتف: ${formData.phone}
-📅 التاريخ: ${formData.date}
-👥 عدد الأشخاص: ${formData.guests}
-💼 الباقة: ${packageDetails.name}
+👤 *الاسم:* ${formData.name}
+📞 *الهاتف:* ${formData.phone}
+📅 *التاريخ:* ${formData.date}
+👥 *عدد الأشخاص:* ${formData.guests}
+🎫 *الباقة:* ${packageDetails.name}
 
-💰 السعر الأساسي: ${basePrice} EGP
-${isValidCode ? `🏷️ كود الخصم: ${discountCode}` : ""}
-${discountAmount > 0 ? `💵 قيمة الخصم: ${discountAmount} EGP (${appliedDiscount * 100}%)` : ""}
+💰 *الإجمالي:* ${totalPrice} جنيه
+${formData.notes ? `📝 *ملاحظات:* ${formData.notes}` : ""}
 
-✅ *الإجمالي: ${totalPrice} EGP*
-
-${formData.notes ? `📝 ملاحظات: ${formData.notes}` : ""}
-
-🙏✨ شكرًا لاختياركم نايت كلوب، نتمنى لكم عيداً سعيد مليئة بالفرح والاحتفالات!
+*يرجى الاتصال على 01055599706 وإرسال اللوكيشن للمكان قبل التحرك.*
 `.trim();
 
   const encodedMessage = encodeURIComponent(whatsappMessage);
@@ -188,7 +183,7 @@ ${formData.notes ? `📝 ملاحظات: ${formData.notes}` : ""}
     {
       icon: Phone,
       title: "اتصل بنا",
-      description: "01055599706 / 01286110562",
+      description: "01055599706",
       color: "text-yellow-400",
       bg: "bg-yellow-400/10",
     },
@@ -254,9 +249,9 @@ ${formData.notes ? `📝 ملاحظات: ${formData.notes}` : ""}
             className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-5 md:mb-8 text-white"
           >
             <span className="text-yellow-400 sm:text-transparent sm:bg-clip-text sm:bg-gradient-to-r sm:from-yellow-400 sm:to-yellow-600">
-              احجز الآن في أفضل نايت كلوب 2026
+              احجز الآن في أفضل نايت كلوب 2027
             </span>
-            <span className="block text-lg md:text-2xl mt-2">+20 1055599706 - واتس - InstaPay</span>
+            <span className="block text-lg md:text-2xl mt-2">01055599706 - واتس - InstaPay</span>
           </h2>
           <p className="text-base sm:text-lg md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
             فريقنا متاح على مدار الساعة لمساعدتك في الحجز والإجابة على
@@ -454,7 +449,7 @@ ${formData.notes ? `📝 ملاحظات: ${formData.notes}` : ""}
                         aria-required="true"
                         aria-describedby="phone-error"
                         className="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 md:px-4 md:py-3 pl-10 md:pl-12 text-sm md:text-base text-white focus:outline-none focus:ring-2 focus:ring-yellow-400/50 focus:border-yellow-400/30"
-                        placeholder="مثال: 01234567890"
+                        placeholder="مثال: 01055599706"
                         autoComplete="tel"
                       />
                       <div id="phone-error" className="sr-only" role="alert" aria-live="polite"></div>

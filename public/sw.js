@@ -1,9 +1,9 @@
 // Service Worker for Night Club Egypt
 // تحسين الأداء والتخزين المؤقت
 
-const CACHE_NAME = 'nightclub-egypt-v1.0.0';
-const STATIC_CACHE = 'nightclub-static-v1.0.0';
-const DYNAMIC_CACHE = 'nightclub-dynamic-v1.0.0';
+const CACHE_NAME = 'nightclub-egypt-v1.1.0';
+const STATIC_CACHE = 'nightclub-static-v1.1.0';
+const DYNAMIC_CACHE = 'nightclub-dynamic-v1.1.0';
 
 // الملفات المهمة للتخزين المؤقت
 const STATIC_FILES = [
@@ -117,6 +117,11 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
+
+  // لا تخزين مؤقت لخادم التطوير المحلي أو أصول Next.js أثناء التطوير
+  if (url.hostname === 'localhost' || url.hostname === '127.0.0.1') {
+    return;
+  }
   
   // تجاهل طلبات POST
   if (request.method !== 'GET') {

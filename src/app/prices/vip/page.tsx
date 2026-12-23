@@ -10,14 +10,14 @@ import { Phone, MessageCircle, Calendar, Star, Crown } from 'lucide-react'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: '💎 أسعار VIP نايت كلوب القاهرة 2026 | باقات VIP من 1500 جنيه | احجز سهرة VIP',
+  title: '💎 أسعار VIP نايت كلوب القاهرة 2027 | باقات VIP من 1500 جنيه | احجز سهرة VIP',
   description: '💎 لو بتحب تختار VIP، عندنا باقات VIP في نايت كلوب القاهرة من 1500 جنيه. طاولات خاصة، مشروبات مجانية، خدمة VIP سريعة. احجز بسهوله الآن!',
   keywords: [
     'أسعار VIP نايت كلوب القاهرة', 'باقة VIP نايت كلوب', 'حجز VIP نايت كلوب القاهرة',
     'سهرات VIP القاهرة', 'سهرة VIP 1500 جنيه', 'طاولات VIP نايت كلوب',
     'باقة VIP بريميوم', 'VIP لوكشري نايت كلوب', 'طاولات خاصة نايت كلوب',
     'مشروبات مجانية VIP', 'خدمة شخصية فاخرة', 'حجز VIP فوري',
-    'نايت كلوب VIP القاهرة', 'أسعار باقات VIP', 'VIP نايت كلوب 2026',
+    'نايت كلوب VIP القاهرة', 'أسعار باقات VIP', 'VIP نايت كلوب 2027',
     'طاولة VIP نايت كلوب', 'خدمة VIP استثنائية', 'حجز باقة VIP'
   ]
 }
@@ -148,7 +148,7 @@ export default function VIPPrices() {
                   احجز عبر الواتساب
                 </Button>
               </Link>
-              <Link href="tel:+201055599706">
+              <Link href="tel:01055599706">
                 <Button
                   size="lg"
                   variant="outline"

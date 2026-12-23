@@ -45,7 +45,7 @@ const VideoSchema = ({ video }: { video: VideoData }) => {
     "description": video.description,
     "thumbnailUrl": `${baseUrl}${video.poster}`,
     "contentUrl": `${baseUrl}${video.src}`,
-    "uploadDate": "2026-01-01T00:00:00Z",
+    "uploadDate": "2027-01-01T00:00:00Z",
     "duration": `PT${video.duration || 25}S`,
     "embedUrl": `${baseUrl}${video.src}`,
     "publisher": {
@@ -82,23 +82,23 @@ const defaultVideos: VideoData[] = [
   {
     id: "1",
     src: "/videos/nightclubegypt2.mp4",
-    poster: "/images/nightclubeg3.jpg",
+    poster: "images/nightclubeg3.jpg",
     title: " ",
     description: " ",
     duration: "30"
   },
   {
     id: "2",
-    src: "/videos/Disco NoX Club.mp4",
-    poster: "/images/nightclubeg3.jpg",
+    src: "/images/NOX CLUB 01055599706.mp4",
+    poster: "images/nightclubeg3.jpg",
     title: "أفضل السهرات في نايت كلوب مصر",
     description: "استمتع بأجمل سهرات مميزة وأجواء فاخرة مع أشهر النجوم والراقصات.",
     duration: "25"
   },
    {
     id: "3",
-    src: "/videos/King Club.mp4",
-    poster: "/images/1000799787.jpg",
+    src: "/images/king.club29 - 7431179644663024914.mp4 ",
+    poster: "images/1000799787.jpg",
     title: "افضل الرقصات الرقص الشرقي",
     description: "استمتع بأجمل سهرات مميزة وأجواء فاخرة مع أشهر النجوم والراقصات.",
     duration: "25"

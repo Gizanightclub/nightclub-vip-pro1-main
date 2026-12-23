@@ -18,7 +18,7 @@ const LogoStructuredData = () => {
     },
     "contentUrl": "https://nightclubegypt.com/images/nightclub8.jpeg",
     "encodingFormat": "image/jpeg",
-    "uploadDate": "2024-01-01T00:00:00Z",
+    "uploadDate": "2027-01-01T00:00:00Z",
     "creator": {
       "@type": "Organization",
       "name": "Night Club Egypt"
@@ -26,7 +26,7 @@ const LogoStructuredData = () => {
     "license": "https://nightclubegypt.com/license",
     "acquireLicensePage": "https://nightclubegypt.com/license",
     "creditText": "Night Club Egypt",
-    "copyrightNotice": "© 2024 Night Club Egypt. All rights reserved.",
+      "copyrightNotice": "© 2027 Night Club Egypt. All rights reserved.",
     "keywords": [
       "نايت كلوب مصر",
       "شعار نايت كلوب",
@@ -58,7 +58,7 @@ const LogoStructuredData = () => {
     },
     "contentUrl": "https://nightclubegypt.com/images/nightclubegypt.com (3).jpg",
     "encodingFormat": "image/png",
-    "uploadDate": "2024-01-01T00:00:00Z",
+    "uploadDate": "2027-01-01T00:00:00Z",
     "creator": {
       "@type": "Organization",
       "name": "Night Club Egypt"
@@ -66,7 +66,7 @@ const LogoStructuredData = () => {
     "license": "https://nightclubegypt.com/license",
     "acquireLicensePage": "https://nightclubegypt.com/license",
     "creditText": "Night Club Egypt",
-    "copyrightNotice": "© 2024 Night Club Egypt. All rights reserved.",
+    "copyrightNotice": "© 2027 Night Club Egypt. All rights reserved.",
     "keywords": [
       "نايت كلوب مصر",
       "شعار عالي الجودة",

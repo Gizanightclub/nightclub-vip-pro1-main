@@ -43,7 +43,7 @@ export default function PlaceDetailPage({ params: paramsPromise }: PageProps) {
       .slice(0, 3);
   }, [params.slug, place?.price]);
 
-  const phone = "+201055599706";
+  const phone = "01055599706";
   const whatsappLink = `https://wa.me/201055599706?text=${encodeURIComponent(`مرحبا، أود حجز ${place?.name} في القاهرة. يرجى التواصل.`)}`;
   const mapQuery = encodeURIComponent(`${place?.name} ${place?.location} القاهرة`);
 
@@ -121,7 +121,7 @@ export default function PlaceDetailPage({ params: paramsPromise }: PageProps) {
                 datePublished: new Date().toISOString().split("T")[0],
                 reviewRating: { "@type": "Rating", ratingValue: 5 },
                 reviewBody:
-                  "الخدمة ممتازة في اینيچ. حجز VIP وسفر ذهاب وعودة من خلال +201055599706 بسرعة وسهولة."
+                  "الخدمة ممتازة في اینيچ. حجز VIP وسفر ذهاب وعودة من خلال 01055599706 بسرعة وسهولة."
               }
             ]
           }, null, 2)
@@ -161,7 +161,7 @@ export default function PlaceDetailPage({ params: paramsPromise }: PageProps) {
               "license": `${NIGHTCLUB_BASE_INFO.domain}/license`,
               "acquireLicensePage": `${NIGHTCLUB_BASE_INFO.domain}/contact`,
               "creditText": "Night Club Egypt",
-              "copyrightNotice": "© 2026 Night Club Egypt. All rights reserved.",
+              "copyrightNotice": "© 2027 Night Club Egypt. All rights reserved.",
               "keywords": place?.keywords?.join(", "),
               "contentUrl": `${NIGHTCLUB_BASE_INFO.domain}${seoImage}`,
               "thumbnail": {
@@ -186,7 +186,7 @@ export default function PlaceDetailPage({ params: paramsPromise }: PageProps) {
                 "height": 1200
               }
             },
-            "datePublished": "2024-01-01",
+              "datePublished": "2027-01-01",
             "dateModified": new Date().toISOString().split("T")[0],
             "mainEntityOfPage": {
               "@type": "WebPage",
@@ -241,7 +241,7 @@ export default function PlaceDetailPage({ params: paramsPromise }: PageProps) {
                   <div className="mb-4">
                     <Image
                       src={seoImage}
-                      alt={`${place!.name} - نايت كلوب فاخر في ${place!.location}. ${place!.keywords?.slice(0, 10).join(', ')} | حجز VIP ${place!.price} جنيه، ديسكو، رقص شرقي، DJs، موسيقى حية - Night Club Egypt 2026`}
+                      alt={`${place!.name} - نايت كلوب فاخر في ${place!.location}. ${place!.keywords?.slice(0, 10).join(', ')} | حجز VIP ${place!.price} جنيه، ديسكو، رقص شرقي، DJs، موسيقى حية - Night Club Egypt 2027`}
                       width={800}
                       height={600}
                       priority={true}
