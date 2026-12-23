@@ -51,6 +51,7 @@ const VideoSchema = ({ video }: { video: VideoData }) => {
     "publisher": {
       "@type": "Organization",
       "name": "Night Club Egypt",
+      "url": baseUrl,
       "logo": {
         "@type": "ImageObject",
         "url": `${baseUrl}/images/logo-seo-1200x1200.webp`
@@ -58,7 +59,8 @@ const VideoSchema = ({ video }: { video: VideoData }) => {
     },
     "creator": {
       "@type": "Organization",
-      "name": "Night Club Egypt"
+      "name": "Night Club Egypt",
+      "url": baseUrl
     },
     "genre": "Entertainment",
     "inLanguage": "ar",
@@ -82,23 +84,23 @@ const defaultVideos: VideoData[] = [
   {
     id: "1",
     src: "/videos/nightclubegypt2.mp4",
-    poster: "images/nightclubeg3.jpg",
-    title: " ",
-    description: " ",
+    poster: "/images/nightclubeg3.jpg",
+    title: "أفضل السهرات في نايت كلوب مصر",
+    description: "استمتع بأجمل سهرات مميزة وأجواء فاخرة مع أشهر النجوم والراقصات.",
     duration: "30"
   },
   {
     id: "2",
     src: "/images/NOX CLUB 01055599706.mp4",
-    poster: "images/nightclubeg3.jpg",
+    poster: "/images/nightclubeg3.jpg",
     title: "أفضل السهرات في نايت كلوب مصر",
     description: "استمتع بأجمل سهرات مميزة وأجواء فاخرة مع أشهر النجوم والراقصات.",
     duration: "25"
   },
    {
     id: "3",
-    src: "/images/king.club29 - 7431179644663024914.mp4 ",
-    poster: "images/1000799787.jpg",
+    src: "/images/king.club29 - 7431179644663024914.mp4",
+    poster: "/images/1000799787.jpg",
     title: "افضل الرقصات الرقص الشرقي",
     description: "استمتع بأجمل سهرات مميزة وأجواء فاخرة مع أشهر النجوم والراقصات.",
     duration: "25"
