@@ -113,7 +113,7 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-lg mb-15 text-gray-300 leading-relaxed"
             >
-              <p>أفضل شركة حجز في مصر! 🔥</p>
+              <p>أفضل شركة حجز نايت كلوب في مصر! 🔥</p>
               <p>نحن نوفّر لك أفضل السهرات 🎉</p>
               <p>الحفلات، والفعاليات بكل سهولة وأمان.</p>
               <p>يرجى العلم أننا مكتب سياحي لسهرات</p>
