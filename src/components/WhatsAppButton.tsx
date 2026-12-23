@@ -23,7 +23,7 @@ const WhatsAppButton = ({
   const [showWelcomeBanner, setShowWelcomeBanner] = useState(false);
   const [hasInteracted, setHasInteracted] = useState(false);
   const [typedText, setTypedText] = useState("");
-  const fullText = "كل عام وأنتم بخير 2027 - أفضل العروض والأسعار تبدأ من 750 جنيه للحجز";
+  const fullText = "كل عام وأنتم بخير 2027 - أفضل العروض والأسعار تبدأ من 1000 جنيه للحجز";
 
   useEffect(() => {
     // إظهار الأزرار بعد 2 ثانية من تحميل الصفحة

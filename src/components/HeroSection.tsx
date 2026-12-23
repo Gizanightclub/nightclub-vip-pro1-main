@@ -95,7 +95,7 @@ const HeroSection = () => {
               <div className="inline-block bg-transparent border border-transparent text-sky-200 rounded-xl px-4 py-2 text-center">
                 <div className="flex items-center justify-center sm:justify-start">
                   <Image
-                    src="/images/HAPPY NEW YEAR 2027.png"
+                    src="/images/2026 nighclub (1).png"
                     alt="سهرات مستمرة"
                     width={500}
                     height={150}

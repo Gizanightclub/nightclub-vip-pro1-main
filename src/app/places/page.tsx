@@ -14,7 +14,25 @@ import InternalLinks from "@/components/InternalLinks";
 const cairoAreas = ["القاهرة", "الجيزة", "الجيزه", "العجوزه", "العجوزة", "الزمالك"];
 const filteredPlaces = places.filter((place) =>
   place.slug === "ovid-club" || cairoAreas.some((area) => place.location.includes(area))
-);
+).sort((a, b) => a.price - b.price);
+
+const royalKingIndex = filteredPlaces.findIndex((place) => place.slug === "royal-king");
+const foxClubIndex = filteredPlaces.findIndex((place) => place.slug === "fox-club");
+
+if (royalKingIndex >= 0 && foxClubIndex >= 0) {
+  const [foxClub] = filteredPlaces.splice(foxClubIndex, 1);
+  const updatedRoyalKingIndex = filteredPlaces.findIndex((place) => place.slug === "royal-king");
+  filteredPlaces.splice(updatedRoyalKingIndex + 1, 0, foxClub);
+}
+
+const noxClubIndex = filteredPlaces.findIndex((place) => place.slug === "nox-club");
+const updatedFoxClubIndex = filteredPlaces.findIndex((place) => place.slug === "fox-club");
+
+if (noxClubIndex >= 0 && updatedFoxClubIndex >= 0) {
+  const [noxClub] = filteredPlaces.splice(noxClubIndex, 1);
+  const finalFoxClubIndex = filteredPlaces.findIndex((place) => place.slug === "fox-club");
+  filteredPlaces.splice(finalFoxClubIndex + 1, 0, noxClub);
+}
 
 export default function PlacesPage() {
   return (

@@ -607,6 +607,35 @@ export const nightclubSEOKeywords = {
       "الدقي لاونج ليلي",
     ]
   },
+
+  // 15. Elmanar Club - المهندسين
+  elmanar_club: {
+    name: "ELMANAR CLUB",
+    arabicName: "المنار كلوب",
+    location: "المهندسين - القاهرة",
+    keywords: [
+      "ELMANAR CLUB",
+      "Elmanar Club Cairo",
+      "Elmanar Nightclub",
+      "Elmanar Club Mohandessin",
+      "Book Elmanar Club",
+      "Elmanar Club VIP booking",
+      "Elmanar Club prices",
+      "Elmanar Club 1500",
+      "Elmanar Club first row VIP",
+      "Nightclub Mohandessin Cairo",
+      "المنار كلوب",
+      "المنار كلوب المهندسين",
+      "نايت كلوب المهندسين",
+      "حجز المنار كلوب",
+      "حجز المنار كلوب المهندسين",
+      "أسعار المنار كلوب",
+      "المنار كلوب 1500",
+      "المنار كلوب صف أول VIP",
+      "المنار كلوب مشروبات مجانية",
+      "المنار كلوب فاكهة ومقبلات",
+    ]
+  },
 };
 
 // Export common SEO keyword categories

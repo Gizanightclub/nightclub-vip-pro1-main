@@ -3,10 +3,10 @@
 
 export const PLACE_SEO_IMAGES: Record<string, string> = {
   // Tango Club
-  "tango-club": "/images/nightclubeg2.jpg",
+  "tango-club": "/images/RAHMA MOHSEN 01055599706.jpg",
 
   // Vieena Club
-  "vieena-club": "/images/VIEENA CLUB 01055599706.webp",
+  "vieena-club": "/images/ABDELBASETHAMOUDA 01055599706.jpg",
 
   // Cash Cairo
   "cash-cairo": "/images/Cash Cairo.webp",
@@ -30,16 +30,19 @@ export const PLACE_SEO_IMAGES: Record<string, string> = {
   "rovi-club": "/images/ROVI Club1.png",
 
   // Fox Club
-  "fox-club": "/images/2027-03-29.webp",
+  "fox-club": "/images/BOSSY.jpg",
 
   // Royal King (was Aowtar Club)
-  "royal-king": "/images/royal-king-promo.webp",
+  "royal-king": "/images/nightclubegypt.com15.jpg",
+
+  // Elmanar Club
+  "elmanar-club": "/images/BELLYDANCER.jpg",
 
   // Maluonaerr Club
   "maluonaerr-club": "/images/naloner.jpg",
 
   // Nox Club
-  "nox-club": "/images/nox club 01055599706.jpg",
+  "nox-club": "/images/ESLAM KABONGA 01055599706.jpg",
 
   // King Club
   "king-club": "/images/nightclubeg.jpg",

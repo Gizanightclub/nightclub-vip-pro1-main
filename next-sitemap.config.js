@@ -17,7 +17,8 @@ module.exports = {
       'tango-club', 'vieena-club', 'royal-king', 'fox-club', 'peacock-club',
       'nox-club', 'stage-cairo-club', 'cash-cairo', 'omni-club-cairo', 'echo-club',
       'king-club', 'cosmo-lounge-and-club', 'ovid-club', 'shots-club', 'rovi-club',
-      'rai-club-nile-dragon-boat', 'volt-lounge', 'sansee-club', 'disco-nox-club', 'sahalal-club', 'kalije-club'
+      'rai-club-nile-dragon-boat', 'volt-lounge', 'sansee-club', 'disco-nox-club', 'sahalal-club',
+      'kalije-club', 'elmanar-club'
     ];
 
     const locations = ['cairo', 'alexandria', 'giza', 'el-gouna', 'hurghada', 'north-coast', 'sharm-el-sheikh'];

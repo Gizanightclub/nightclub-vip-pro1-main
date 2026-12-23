@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { places } from '@/lib/places'
+import { getPlaceSEOImage } from '@/lib/seo-images'
 
 function escapeXml(value: string) {
   return value
@@ -155,7 +156,7 @@ export async function GET() {
   // 👇 إضافة صور الأماكن الديناميكية
   const placeImages = places.map((place) => ({
     slug: place.slug,
-    url: `${baseUrl}${place.image}`,
+    url: `${baseUrl}${getPlaceSEOImage(place.slug)}`,
     caption: `${place.name} - ${place.description}`,
     location: place.location,
     title: `${place.name} - نايت كلوب ${place.location}`

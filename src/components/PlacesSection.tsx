@@ -10,6 +10,24 @@ import StarRating from "./StarRating";
 
 const PlacesSection = () => {
   const [sparkles, setSparkles] = useState<Array<{ left: string; top: string; delay: string }>>([]);
+  const sortedPlaces = [...places].sort((a, b) => a.price - b.price);
+  const royalKingIndex = sortedPlaces.findIndex((place) => place.slug === "royal-king");
+  const foxClubIndex = sortedPlaces.findIndex((place) => place.slug === "fox-club");
+
+  if (royalKingIndex >= 0 && foxClubIndex >= 0) {
+    const [foxClub] = sortedPlaces.splice(foxClubIndex, 1);
+    const updatedRoyalKingIndex = sortedPlaces.findIndex((place) => place.slug === "royal-king");
+    sortedPlaces.splice(updatedRoyalKingIndex + 1, 0, foxClub);
+  }
+
+  const noxClubIndex = sortedPlaces.findIndex((place) => place.slug === "nox-club");
+  const updatedFoxClubIndex = sortedPlaces.findIndex((place) => place.slug === "fox-club");
+
+  if (noxClubIndex >= 0 && updatedFoxClubIndex >= 0) {
+    const [noxClub] = sortedPlaces.splice(noxClubIndex, 1);
+    const finalFoxClubIndex = sortedPlaces.findIndex((place) => place.slug === "fox-club");
+    sortedPlaces.splice(finalFoxClubIndex + 1, 0, noxClub);
+  }
 
   useEffect(() => {
     const newSparkles = Array.from({ length: 15 }, () => ({
@@ -65,7 +83,7 @@ const PlacesSection = () => {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {places.slice(0, 6).map((place, index) => (
+          {sortedPlaces.slice(0, 6).map((place, index) => (
             <motion.div
               key={place.slug}
               initial={{ opacity: 0, y: 20 }}

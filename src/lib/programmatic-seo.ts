@@ -29,6 +29,7 @@ export async function generateClubPages() {
     { slug: 'fox-club', name: 'فوكس كلوب', location: 'القاهرة' },
     { slug: 'rovi-club', name: 'روفي كلوب', location: 'القاهرة' },
     { slug: 'nox-club', name: 'نوكس كلوب', location: 'الزمالك' },
+    { slug: 'elmanar-club', name: 'المنار كلوب', location: 'المهندسين' },
     { slug: 'omni-club', name: 'أومني كلوب', location: 'وسط البلد' },
     { slug: 'echo-club', name: 'إيكو كلوب', location: 'العجوزة' }
   ]
